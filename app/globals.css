@@ -1,0 +1,20 @@
+:root{--ink:#f6f7fb;--muted:#a9b3c5;--bg:#0b0e13;--card:#121622;--stroke:#1c2333;--brand:#bdf0d9;--brand2:#90b6ff}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,Arial}
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+.hero{padding:88px 0 40px;background:radial-gradient(80% 60% at 80% 10%, rgba(144,182,255,.08), transparent 60%),radial-gradient(80% 60% at 10% 90%, rgba(189,240,217,.10), transparent 60%)}
+h1{font-size:64px;line-height:1.04;margin:0 0 16px}
+h1 i{font-style:italic}
+.sub{color:var(--muted);font-size:22px;margin-bottom:28px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 22px;border-radius:14px;border:1px solid var(--stroke);text-decoration:none;font-weight:700}
+.btnP{background:linear-gradient(90deg,var(--brand),var(--brand2));color:#0c1320}
+.btnG{color:var(--ink)}
+.section{padding:56px 0}
+.card{background:var(--card);border:1px solid var(--stroke);border-radius:18px;padding:22px}
+.grid{display:grid;gap:24px}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.badges{display:flex;gap:12px;flex-wrap:wrap;opacity:.9}
+.badge{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--stroke);color:var(--muted);font-size:13px}
+figure.center{display:flex;justify-content:center}
+figure.center img{max-width:860px;width:100%;border-radius:22px;border:1px solid var(--stroke);box-shadow:0 40px 120px rgba(0,0,0,.4)}
+footer{border-top:1px solid var(--stroke);color:var(--muted);padding:36px 0;margin-top:40px}
+@media(max-width:900px){h1{font-size:44px}.grid.two{grid-template-columns:1fr}}
